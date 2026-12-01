@@ -8,7 +8,7 @@
 
 
 
-
+## Projects
 The Cable Behind the Phone
 A market basket analysis story: what 185,686 orders revealed about the things customers buy together
 By [Your Name] | Tools: MySQL, SQL window functions and CTEs
